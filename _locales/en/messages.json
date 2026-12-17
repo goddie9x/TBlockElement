@@ -348,6 +348,57 @@
   "annoyancesStickyVideoLabel": {
     "message": "Sticky videos"
   },
+  "fbFeaturesTitle": {
+    "message": "Facebook privacy"
+  },
+  "fbFeaturesHint": {
+    "message": "Extra Facebook controls. Changes apply immediately, no reload needed."
+  },
+  "fbFeatureSaved": {
+    "message": "Facebook settings saved"
+  },
+  "fbBlockPixelLabel": {
+    "message": "Block Facebook Pixel"
+  },
+  "fbBlockPixelDesc": {
+    "message": "Block the Facebook tracking pixel (connect.facebook.net and facebook.com/tr) on every site."
+  },
+  "fbBlockSeenChatLabel": {
+    "message": "Block Seen in Chat"
+  },
+  "fbBlockSeenChatDesc": {
+    "message": "Hide your seen status in Facebook chat and Messenger."
+  },
+  "fbBlockTypingChatLabel": {
+    "message": "Block Typing in Chat"
+  },
+  "fbBlockTypingChatDesc": {
+    "message": "Hide your typing indicator in Facebook chat and Messenger."
+  },
+  "fbBlockSeenStoryLabel": {
+    "message": "Block Seen in Story"
+  },
+  "fbBlockSeenStoryDesc": {
+    "message": "Hide your seen status in Facebook Stories."
+  },
+  "fbPreventFeedRefreshLabel": {
+    "message": "Prevent News Feed auto-refresh"
+  },
+  "fbPreventFeedRefreshDesc": {
+    "message": "Stop Facebook from reloading the News Feed when you switch back to the tab."
+  },
+  "fbBlockSuggestedPostsLabel": {
+    "message": "Block suggested posts"
+  },
+  "fbBlockSuggestedPostsDesc": {
+    "message": "Hide \"Suggested for you\" posts in your Facebook News Feed."
+  },
+  "fbShowTimeCounterLabel": {
+    "message": "Show Time Counter"
+  },
+  "fbShowTimeCounterDesc": {
+    "message": "Display time spent on Facebook today."
+  },
   "exceptionsTitle": {
     "message": "Exceptions (never block)"
   },
@@ -549,6 +600,15 @@
   "dontAskAgain": {
     "message": "Don't ask again on this site"
   },
+  "clearBlockedPopupsButton": {
+    "message": "Clear"
+  },
+  "clearBlockedPopupsTitle": {
+    "message": "Clear blocked popup notices"
+  },
+  "dismissBlockedPopup": {
+    "message": "Dismiss"
+  },
   "revokePopupAllowButton": {
     "message": "Block again"
   },
@@ -569,6 +629,12 @@
   },
   "youtubeAdAutoSkipHelp": {
     "message": "Off by default. Turning this on may make YouTube detect ad skipping more easily."
+  },
+  "ytStealthAdBlockLabel": {
+    "message": "Block YouTube ads (stealth mode)"
+  },
+  "ytStealthAdBlockHelp": {
+    "message": "On by default. Removes ad data from the player response up front instead of blocking requests or deleting ad elements, so YouTube is far less likely to detect it and show the anti-adblock wall. Turn it off to return to the old behavior (speed up / skip once an ad is already playing)."
   },
   "blockedPageTitle": {
     "message": "This page was blocked by TBlock"

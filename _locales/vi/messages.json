@@ -347,6 +347,57 @@
   "annoyancesStickyVideoLabel": {
     "message": "Video dính (sticky)"
   },
+  "fbFeaturesTitle": {
+    "message": "Quyền riêng tư Facebook"
+  },
+  "fbFeaturesHint": {
+    "message": "Các tính năng riêng cho Facebook. Thay đổi áp dụng ngay, không cần tải lại trang."
+  },
+  "fbFeatureSaved": {
+    "message": "Đã lưu cài đặt Facebook"
+  },
+  "fbBlockPixelLabel": {
+    "message": "Chặn Facebook Pixel"
+  },
+  "fbBlockPixelDesc": {
+    "message": "Chặn pixel theo dõi của Facebook (connect.facebook.net và facebook.com/tr) trên mọi trang web."
+  },
+  "fbBlockSeenChatLabel": {
+    "message": "Chặn Seen trong Chat"
+  },
+  "fbBlockSeenChatDesc": {
+    "message": "Ẩn trạng thái đã xem trong chat Facebook và Messenger."
+  },
+  "fbBlockTypingChatLabel": {
+    "message": "Chặn Typing trong Chat"
+  },
+  "fbBlockTypingChatDesc": {
+    "message": "Ẩn dấu hiệu đang nhập trong chat Facebook và Messenger."
+  },
+  "fbBlockSeenStoryLabel": {
+    "message": "Chặn Seen trong Story"
+  },
+  "fbBlockSeenStoryDesc": {
+    "message": "Ẩn trạng thái đã xem trong Story Facebook."
+  },
+  "fbPreventFeedRefreshLabel": {
+    "message": "Chặn News Feed tự tải lại"
+  },
+  "fbPreventFeedRefreshDesc": {
+    "message": "Ngăn Facebook tải lại News Feed khi bạn quay lại tab."
+  },
+  "fbBlockSuggestedPostsLabel": {
+    "message": "Chặn bài viết gợi ý"
+  },
+  "fbBlockSuggestedPostsDesc": {
+    "message": "Ẩn các bài \"Gợi ý cho bạn\" trong News Feed Facebook."
+  },
+  "fbShowTimeCounterLabel": {
+    "message": "Hiện đồng hồ thời gian"
+  },
+  "fbShowTimeCounterDesc": {
+    "message": "Hiển thị thời gian đã dùng Facebook hôm nay."
+  },
   "exceptionsTitle": {
     "message": "Ngoại lệ (không bao giờ chặn)"
   },
@@ -548,6 +599,15 @@
   "dontAskAgain": {
     "message": "Không hỏi lại trên trang này"
   },
+  "clearBlockedPopupsButton": {
+    "message": "Xoá hết"
+  },
+  "clearBlockedPopupsTitle": {
+    "message": "Xoá các thông báo popup đã chặn"
+  },
+  "dismissBlockedPopup": {
+    "message": "Bỏ qua"
+  },
   "revokePopupAllowButton": {
     "message": "Chặn lại"
   },
@@ -568,6 +628,12 @@
   },
   "youtubeAdAutoSkipHelp": {
     "message": "Mặc định tắt. Bật tùy chọn này có thể khiến YouTube dễ phát hiện hành vi bỏ quảng cáo hơn."
+  },
+  "ytStealthAdBlockLabel": {
+    "message": "Chặn quảng cáo YouTube (chế độ ẩn)"
+  },
+  "ytStealthAdBlockHelp": {
+    "message": "Mặc định bật. Loại bỏ dữ liệu quảng cáo khỏi phản hồi của trình phát ngay từ đầu, thay vì chặn request hay xóa phần tử quảng cáo — cách này khó bị YouTube phát hiện và hiện tường chặn trình chặn quảng cáo hơn. Tắt đi thì quay về cách cũ (tăng tốc/bỏ qua khi quảng cáo đã phát)."
   },
   "blockedPageTitle": {
     "message": "Trang này đã bị TBlock chặn"
