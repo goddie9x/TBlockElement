@@ -1,7 +1,7 @@
 {
     "name": "TBlock",
     "description": "__MSG_appDescription__",
-    "version": "1.0.7.10",
+    "version": "1.0.7.11",
     "default_locale": "vi",
     "icons": {
         "16": "assets/image/icon-16.png",
@@ -13,6 +13,17 @@
         "default_popup": "src/popup.html"
     },
     "content_scripts": [
+        {
+            "matches": [
+                "<all_urls>"
+            ],
+            "js": [
+                "assets/js/content/disable-bridge.js"
+            ],
+            "run_at": "document_start",
+            "all_frames": true,
+            "match_about_blank": true
+        },
         {
             "matches": [
                 "<all_urls>"
