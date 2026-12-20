@@ -1,7 +1,7 @@
 {
     "name": "TBlock",
     "description": "__MSG_appDescription__",
-    "version": "1.0.7.12",
+    "version": "1.0.7.13",
     "default_locale": "vi",
     "icons": {
         "16": "assets/image/icon-16.png",
@@ -100,6 +100,11 @@
     ],
     "declarative_net_request": {
         "rule_resources": [
+            {
+                "id": "ruleset_1",
+                "enabled": true,
+                "path": "assets/block/hostRuleYtb.json"
+            },
             {
                 "id": "ruleset_2",
                 "enabled": true,
