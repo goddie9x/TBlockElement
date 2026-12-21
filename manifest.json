@@ -1,7 +1,7 @@
 {
     "name": "TBlock",
     "description": "__MSG_appDescription__",
-    "version": "1.0.7.13",
+    "version": "1.0.7.14",
     "default_locale": "vi",
     "icons": {
         "16": "assets/image/icon-16.png",
@@ -44,7 +44,6 @@
                 "assets/js/content/state.js",
                 "assets/js/content/utils.js",
                 "assets/js/content/unblock.js",
-                "assets/js/content/youtube-prune.js",
                 "assets/js/content/youtube-ads.js",
                 "assets/js/content/youtube-channels.js",
                 "assets/js/content/ads.js",
@@ -109,6 +108,26 @@
                 "id": "ruleset_2",
                 "enabled": true,
                 "path": "assets/block/hostRules.json"
+            },
+            {
+                "id": "ruleset_3a",
+                "enabled": true,
+                "path": "assets/block/jerryn70HostsRulesYT-1.json"
+            },
+            {
+                "id": "ruleset_3b",
+                "enabled": true,
+                "path": "assets/block/jerryn70HostsRulesYT-2.json"
+            },
+            {
+                "id": "ruleset_3c",
+                "enabled": true,
+                "path": "assets/block/jerryn70HostsRulesYT-3.json"
+            },
+            {
+                "id": "ruleset_3d",
+                "enabled": true,
+                "path": "assets/block/jerryn70HostsRulesYT-4.json"
             },
             {
                 "id": "ruleset_4",
